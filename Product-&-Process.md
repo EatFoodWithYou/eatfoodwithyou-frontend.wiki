@@ -11,6 +11,7 @@ Testing
 - [Automate Test Cypress](https://drive.google.com/file/d/1V6-e3ECJq0Vv2w6qWwz6ws-Ud4foqEp2/view?usp=sharing) - PDF Version
 
 ## Process
+Jira: Agile Board
 - [Jira Software](https://se-webtech.atlassian.net/jira/software/projects/WSP/boards/1/roadmap) - Jira Software
 
 
