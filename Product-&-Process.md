@@ -5,11 +5,12 @@
 
 ![uiflow](https://cdn.discordapp.com/attachments/898541289186942978/906908925922775041/unknown.png)
 
-### Persona & Feature
+### User Stories
 - [Persona & Feature](https://miro.com/app/board/o9J_lzIVHG8=/?invite_link_id=781147198563) - Miro
 - [Persona](https://drive.google.com/file/d/1O2Ev6yYtguJoFD-RM0JdQ6X3cB_wt3xq/view?usp=sharing) - Google Drive
 
 ![Persona](https://cdn.discordapp.com/attachments/898541289186942978/906908936731504720/persona.png)
+![Persona Feature](https://cdn.discordapp.com/attachments/898541289186942978/907338694346813520/unknown.png)
 
 ### Testing
 - [Automate Test Cypress](https://drive.google.com/file/d/1V6-e3ECJq0Vv2w6qWwz6ws-Ud4foqEp2/view?usp=sharing) - PDF Version
