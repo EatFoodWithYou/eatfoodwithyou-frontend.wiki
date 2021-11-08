@@ -19,6 +19,6 @@
 - [Jira Software](https://se-webtech.atlassian.net/jira/software/projects/WSP/boards/1/roadmap) - Jira Software
 
 ## Burndown Chart
-![burndown1](https://cdn.discordapp.com/attachments/898541289186942978/907330693267337236/unknown.png)
-![burndown1](https://cdn.discordapp.com/attachments/898541289186942978/907330751060672512/unknown.png)
+![burndown1](https://cdn.discordapp.com/attachments/898541289186942978/907330988852518932/unknown.png)
+![burndown1](https://cdn.discordapp.com/attachments/898541289186942978/907330939359740014/unknown.png)
 ![burndown1](https://cdn.discordapp.com/attachments/898541289186942978/907330824477745212/unknown.png)
